@@ -1,0 +1,82 @@
+###############################################
+# PYTHON BACKEND
+###############################################
+
+backend/venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/**/*.pyc
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.ruff_cache/
+backend/.coverage
+backend/coverage.xml
+
+###############################################
+# FRONTEND (STATIC PWA)
+###############################################
+
+# No node_modules because you don't use npm locally
+# But ignore editor caches and build artifacts
+frontend/.cache/
+frontend/dist/
+frontend/build/
+
+###############################################
+# AI WORKFLOW OUTPUT
+###############################################
+
+bugreports/
+patches/
+fixed/
+
+###############################################
+# EDITOR / IDE FILES
+###############################################
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+###############################################
+# OS FILES
+###############################################
+
+.DS_Store
+Thumbs.db
+
+###############################################
+# LOGS
+###############################################
+
+*.log
+logs/
+*.tmp
+
+###############################################
+# DOCKER
+###############################################
+
+docker/*.log
+docker/*.pid
+docker/data/
+docker/tmp/
+
+###############################################
+# ENVIRONMENT FILES
+###############################################
+
+.env
+.env.*
+*.env.local
+*.env.development
+*.env.production
+
+###############################################
+# MISC
+###############################################
+
+*.bak
+*.old
+*.orig

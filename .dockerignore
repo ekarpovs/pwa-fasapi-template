@@ -1,0 +1,42 @@
+# Python virtual environment
+backend/venv/
+
+# Python caches
+backend/__pycache__/
+backend/**/*.pyc
+backend/.pytest_cache/
+backend/.mypy_cache/
+
+# AI workflow output
+bugreports/
+patches/
+fixed/
+
+# Frontend caches and build artifacts
+frontend/.cache/
+frontend/dist/
+frontend/build/
+
+# Logs
+*.log
+logs/
+
+# Environment files
+.env
+.env.*
+*.env.local
+
+# Git
+.git
+.gitignore
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Docker internal
+docker/*.log
+docker/tmp/
+docker/data/

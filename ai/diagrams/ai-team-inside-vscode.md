@@ -1,3 +1,27 @@
-AI Team Inside VSCode:
+# AI Team Inside VSCode
 
-Planner → FE Dev → BE Dev → Reviewer → Docs → DevOps
+## Diagram
+
+┌──────────────────────────────────────────────────────────────┐
+│                        VSCode Environment                     │
+│                                                              │
+│  ┌──────────────────────────┐   ┌──────────────────────────┐ │
+│  │      Copilot Chat        │   │      Code Editor         │ │
+│  │  (Agent / Ask / Edit)    │   │  (Inline Copilot magic)  │ │
+│  └─────────────┬────────────┘   └──────────────┬───────────┘ │
+│                │                                 │             │
+│                ▼                                 ▼             │
+│     ┌───────────────────┐              ┌───────────────────┐   │
+│     │  Claude Opus      │              │   Copilot Default │   │
+│     │ (Reasoning Agent) │              │ (Inline Developer)│   │
+│     └───────┬───────────┘              └──────────┬────────┘   │
+│             │                                        │           │
+│             ▼                                        ▼           │
+│   ┌──────────────────────┐                ┌────────────────────┐ │
+│   │ Planner / Architect  │                │ Frontend Developer │ │
+│   │ Backend Developer    │                │ Reviewer / Debugger│ │
+│   │ DevOps Engineer      │                │ Small Fixes Agent  │ │
+│   │ Documentation Writer │                └────────────────────┘ │
+│   └──────────────────────┘                                        │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘

@@ -1,0 +1,71 @@
+{
+  "folders": [
+    {
+      "name": "Frontend (PWA)",
+      "path": "frontend"
+    },
+    {
+      "name": "Backend (FastAPI)",
+      "path": "backend"
+    },
+    {
+      "name": "Docker / DevOps",
+      "path": "docker"
+    },
+    {
+      "name": "AI Team Prompts",
+      "path": "ai/prompts"
+    },
+    {
+      "name": "AI Workflows",
+      "path": "ai/workflows"
+    },
+    {
+      "name": "AI Notes",
+      "path": "ai/notes"
+    }
+  ],
+  "settings": {
+    // Make AI prompts easy to open
+    "explorer.compactFolders": false,
+
+    // Improve readability for agent prompts
+    "files.associations": {
+      "*.md": "markdown"
+    },
+
+    // Enable Copilot inline suggestions
+    "editor.inlineSuggest.enabled": true,
+
+    // Default formatting
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+    // Python backend settings
+    "python.defaultInterpreterPath": "backend/venv/bin/python",
+    "python.analysis.typeCheckingMode": "basic",
+
+    // Testing
+    "python.testing.pytestEnabled": true,
+    "python.testing.pytestArgs": ["backend/tests"],
+
+    // JS/Frontend settings
+    "javascript.updateImportsOnFileMove.enabled": "always",
+
+    // Docker
+    "docker.languageserver.formatter.ignoreMultilineInstructions": true
+  },
+  "extensions": {
+    "recommendations": [
+      "github.copilot",
+      "github.copilot-chat",
+      "ms-python.python",
+      "ms-python.vscode-pylance",
+      "ms-azuretools.vscode-docker",
+      "esbenp.prettier-vscode",
+      "humao.rest-client",
+      "ms-vscode.live-server"
+    ]
+  }
+}
+

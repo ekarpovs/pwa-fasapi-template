@@ -1,0 +1,28 @@
+# Python backend (not formatted by Prettier)
+backend/
+
+# AI workflow output
+bugreports/
+patches/
+fixed/
+
+# Node / Prettier caches
+node_modules/
+.prettier-cache/
+
+# Build artifacts
+frontend/dist/
+frontend/build/
+
+# Generated or compiled files
+**/__pycache__/
+**/*.pyc
+
+# Logs
+*.log
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,9 +1,41 @@
 {
   "editor.formatOnSave": true,
   "editor.defaultFormatter": "esbenp.prettier-vscode",
-  "editor.inlineSuggest.enabled": true,
-  "python.defaultInterpreterPath": "backend/venv/bin/python",
+
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.pytest_cache": true,
+    "**/.mypy_cache": true,
+    "**/.DS_Store": true
+  },
+
   "python.analysis.typeCheckingMode": "basic",
+  "python.defaultInterpreterPath": "venv/bin/python",
+
   "python.testing.pytestEnabled": true,
-  "python.testing.pytestArgs": ["backend/tests"]
+  "python.testing.pytestArgs": ["backend"],
+
+  "javascript.suggest.autoImports": true,
+  "javascript.updateImportsOnFileMove.enabled": "always",
+
+  "prettier.singleQuote": true,
+  "prettier.trailingComma": "none",
+
+  "docker.languageserver.formatter.ignoreMultilineInstructions": true,
+
+  "github.copilot.enable": {
+    "*": true,
+    "markdown": true,
+    "plaintext": true
+  },
+
+  "editor.inlineSuggest.enabled": true,
+
+  "terminal.integrated.defaultProfile.linux": "bash",
+
+  "files.associations": {
+    "*.md": "markdown",
+    "*.json": "json"
+  }
 }
+
