@@ -79,6 +79,15 @@ docker-restart:
 dev:
 	make backend-run & make frontend-run
 
+stop:
+	@echo "Stopping backend dev server..."
+	-pkill -f "uvicorn"
+
+	@echo "Stopping frontend dev server..."
+	-pkill -f "python3 -m http.server"
+
+	@echo "All dev processes stopped."
+
 test:
 	make backend-test && make frontend-test
 
