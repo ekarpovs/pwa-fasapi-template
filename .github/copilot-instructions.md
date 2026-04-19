@@ -63,8 +63,10 @@ Record significant architectural or technical decisions in `ai/notes/decisions.m
 
 Reusable prompt templates live in `.github/prompts/`:
 
-- **`new-feature.prompt.md`** — Scaffolds a full-stack feature (router + schema + service + tests + frontend + decision log). Use with `#new-feature` in Copilot Chat, provide a feature name.
+- **`new-feature.prompt.md`** — Scaffolds a full-stack feature (router + schema + service + tests + frontend + decision log). Use with `#new-feature` in Copilot Chat.
 - **`review.prompt.md`** — Reviews code against project conventions (layered backend, vanilla JS frontend, no npm). Use with `#review`.
+- **`generate-tests.prompt.md`** — Generates pytest + httpx tests for a backend module. Use with `#generate-tests`.
+- **`refactor.prompt.md`** — Refactors code to follow project conventions (layered architecture, proper typing). Use with `#refactor`.
 
 ## What NOT To Do
 

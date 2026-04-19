@@ -164,6 +164,8 @@ What this script gives you
 
 ## 6. `new_feature.sh` — AI‑Powered Feature Generator
 
+> **Preferred alternative:** Use `#new-feature` in Copilot Chat instead — it follows project conventions automatically and prompts for a decision log entry. See [AI Prompt Files](#ai-prompt-files).
+
 What it does
 Generates backend, frontend, and DevOps scaffolding for a new feature using Copilot CLI.
 
@@ -204,6 +206,8 @@ What this script gives you
 
 ## 8. `generate_docs.sh` — Automatic Documentation Generator
 
+> **Preferred alternative:** Ask Copilot Chat directly: _"Document feature X, update decisions.md and README"_ — it sees project templates and conventions.
+
 What it does
 Generates feature specs, API docs, architecture notes, changelog entries, and README updates.
 
@@ -224,6 +228,8 @@ What this script gives you
 ---
 
 ## 9. `refactor.sh` — AI‑Powered Refactoring Engine
+
+> **Preferred alternative:** Use `#refactor` in Copilot Chat — it's interactive and follows project conventions. See [AI Prompt Files](#ai-prompt-files).
 
 What it does
 Refactors any file or directory using Copilot CLI.
@@ -252,6 +258,8 @@ What this script gives you
 
 ## 11. `generate_tests.sh` — Automated Test Generator
 
+> **Preferred alternative:** Use `#generate-tests` in Copilot Chat — it follows the project's `httpx.AsyncClient` + pytest patterns. See [AI Prompt Files](#ai-prompt-files).
+
 What it does
 Generates backend (pytest) and frontend (Jest/JS) tests using Copilot CLI.
 
@@ -273,6 +281,8 @@ What this script gives you
 
 ## 12. `find_bugs.sh` — AI‑Powered Bug Finder
 
+> **Preferred alternative:** Use `#review` in Copilot Chat — it checks conventions, bugs, and security in one pass. See [AI Prompt Files](#ai-prompt-files).
+
 What it does
 Analyzes code for bugs, security issues, performance problems, and generates patches.
 
@@ -292,6 +302,8 @@ What this script gives you
 ---
 
 ## 13. `format_code.sh` — Automatic Code Style Formatter
+
+> **Preferred alternative:** Use `cd backend && make format` for Python (Black + isort). No frontend formatter needed for vanilla JS.
 
 What it does
 Formats Python (Black), JS/HTML/CSS/JSON/YAML (Prettier), and unknown types via Copilot.
@@ -364,7 +376,9 @@ This launches:
 
 ## 17. Creating a New Feature
 
-Use the multi-agent feature generator:
+**Recommended:** Use `#new-feature` in Copilot Chat — it's context-aware, follows project conventions, and logs decisions automatically.
+
+Alternatively, use the shell script:
 
 ```bash
 ./scripts/new_feature.sh "Feature name"
@@ -559,7 +573,9 @@ All system documentation is located in the `docs/` directory.
 
 Reusable prompt templates in `.github/prompts/` for use in Copilot Chat:
 
-| Prompt                  | Trigger        | Description                                                                                                                  |
-| ----------------------- | -------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| `new-feature.prompt.md` | `#new-feature` | Scaffolds a full-stack feature: backend (router, schema, service, tests), frontend (api.js + app.js), and decision log entry |
-| `review.prompt.md`      | `#review`      | Reviews code against project conventions defined in `.github/copilot-instructions.md`                                        |
+| Prompt                     | Trigger           | Description                                                                                                                  |
+| -------------------------- | ----------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| `new-feature.prompt.md`    | `#new-feature`    | Scaffolds a full-stack feature: backend (router, schema, service, tests), frontend (api.js + app.js), and decision log entry |
+| `review.prompt.md`         | `#review`         | Reviews code against project conventions defined in `.github/copilot-instructions.md`                                        |
+| `generate-tests.prompt.md` | `#generate-tests` | Generates pytest + httpx tests for a backend module following existing test patterns                                         |
+| `refactor.prompt.md`       | `#refactor`       | Refactors code to follow project conventions (layered architecture, proper typing, vanilla JS)                               |
