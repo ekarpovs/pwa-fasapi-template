@@ -59,6 +59,13 @@ docker compose -f docker/docker-compose.yml up --build
 
 Record significant architectural or technical decisions in `ai/notes/decisions.md` using the template in that file (Decision ID, Context, Options, Consequences).
 
+## AI Prompt Files
+
+Reusable prompt templates live in `.github/prompts/`:
+
+- **`new-feature.prompt.md`** — Scaffolds a full-stack feature (router + schema + service + tests + frontend + decision log). Use with `#new-feature` in Copilot Chat, provide a feature name.
+- **`review.prompt.md`** — Reviews code against project conventions (layered backend, vanilla JS frontend, no npm). Use with `#review`.
+
 ## What NOT To Do
 
 - Don't add npm/node dependencies to the frontend — it's intentionally vanilla JS

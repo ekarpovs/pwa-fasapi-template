@@ -65,9 +65,9 @@ How to use
 
 What this script gives you
 
-- Reproducible project scaffolding  
-- Clean directory layout  
-- All empty files created in correct locations  
+- Reproducible project scaffolding
+- Clean directory layout
+- All empty files created in correct locations
 
 ```bash
 ./bootstrap_project.sh
@@ -75,9 +75,9 @@ What this script gives you
 
 What this script gives you
 
-- Reproducible project scaffolding  
-- Clean directory layout  
-- All empty files created in correct locations  
+- Reproducible project scaffolding
+- Clean directory layout
+- All empty files created in correct locations
 
 ---
 
@@ -95,10 +95,10 @@ How to use
 
 What this script gives you
 
-- Working FastAPI backend  
-- Working PWA frontend  
-- Docker + CI configuration  
-- AI workflow templates  
+- Working FastAPI backend
+- Working PWA frontend
+- Docker + CI configuration
+- AI workflow templates
 
 ---
 
@@ -115,10 +115,10 @@ How to use
 
 What this script gives you
 
-- Fully populated AI prompts  
-- Architecture diagrams  
-- VSCode workspace configuration  
-- Complete project initialization  
+- Fully populated AI prompts
+- Architecture diagrams
+- VSCode workspace configuration
+- Complete project initialization
 
 ---
 
@@ -135,10 +135,10 @@ How to use
 
 What this script gives you
 
-- Clean Git history  
-- Standardized branching model  
-- Initial version tag  
-- Ready for multi‑agent workflow  
+- Clean Git history
+- Standardized branching model
+- Initial version tag
+- Ready for multi‑agent workflow
 
 ---
 
@@ -155,10 +155,10 @@ How to use
 
 What this script gives you
 
-- One command to start everything  
-- Auto‑reload backend  
-- Static server for frontend  
-- Parallel mode for full stack  
+- One command to start everything
+- Auto‑reload backend
+- Static server for frontend
+- Parallel mode for full stack
 
 ---
 
@@ -175,10 +175,10 @@ How to use
 
 What this script gives you
 
-- Automatic feature branch  
-- Automatic task branches  
-- AI‑generated backend + frontend code  
-- Git commits for each task  
+- Automatic feature branch
+- Automatic task branches
+- AI‑generated backend + frontend code
+- Git commits for each task
 
 ---
 
@@ -195,10 +195,10 @@ How to use
 
 What this script gives you
 
-- Production‑ready deployment  
-- Auto‑start on reboot  
-- Zero‑downtime restarts  
-- Clean `/opt/<app>` layout  
+- Production‑ready deployment
+- Auto‑start on reboot
+- Zero‑downtime restarts
+- Clean `/opt/<app>` layout
 
 ---
 
@@ -215,11 +215,11 @@ How to use
 
 What this script gives you
 
-- Complete documentation suite  
-- API reference  
-- Architecture diagrams  
-- Changelog entries  
-- README updates  
+- Complete documentation suite
+- API reference
+- Architecture diagrams
+- Changelog entries
+- README updates
 
 ---
 
@@ -236,15 +236,15 @@ How to use
 
 What this script gives you
 
-- Improved readability  
-- Better structure  
-- Performance improvements  
-- Safe backups  
-- Git commits per file  
+- Improved readability
+- Better structure
+- Performance improvements
+- Safe backups
+- Git commits per file
 
 ---
 
-## 10. `security_hardening.sh` *(optional)*  
+## 10. `security_hardening.sh` _(optional)_
 
 **(Ask Copilot to generate this script.)**
 
@@ -263,11 +263,11 @@ How to use
 
 What this script gives you
 
-- Unit tests  
-- Integration tests  
-- DOM tests  
-- API mocks  
-- Git commits for each test  
+- Unit tests
+- Integration tests
+- DOM tests
+- API mocks
+- Git commits for each test
 
 ---
 
@@ -284,10 +284,10 @@ How to use
 
 What this script gives you
 
-- Bug reports  
-- Suggested patches  
-- Auto‑fixed versions  
-- Full static analysis  
+- Bug reports
+- Suggested patches
+- Auto‑fixed versions
+- Full static analysis
 
 ---
 
@@ -304,24 +304,24 @@ How to use
 
 What this script gives you
 
-- Consistent code style  
-- Automatic formatting  
-- Safe backups  
-- Git commits  
+- Consistent code style
+- Automatic formatting
+- Safe backups
+- Git commits
 
 ## 14.How to Use All of This
 
 This project includes a complete AIâaugmented development environment with:
 
-- multi agent workflows  
-- agent optimized templates  
-- automation scripts  
-- documentation generators  
-- bug finders  
-- test generators  
-- refactoring tools  
-- formatting tools  
-- deployment tools  
+- multi agent workflows
+- agent optimized templates
+- automation scripts
+- documentation generators
+- bug finders
+- test generators
+- refactoring tools
+- formatting tools
+- deployment tools
 
 Below is the recommended workflow for using the entire system effectively.
 
@@ -386,7 +386,6 @@ Use the files in:
 - ai/workflows/
 - ai/notes/
 - ai/handbook/
-
 
 These guide Copilot Agents to:
 
@@ -462,7 +461,7 @@ This produces:
 - suggested patches
 - bug reports
 - auto‑fixed versions
- 
+
 ## 23. Formatting Code
 
 ```bash
@@ -488,7 +487,7 @@ This handles:
 - systemd service
 - environment variables
 - zero‑downtime restart
- 
+
 ## 25. Updating AI Workflow Files
 
 If you update any AI templates or handbooks:
@@ -555,3 +554,12 @@ All system documentation is located in the `docs/` directory.
 - [Automation Scripts](docs/project/automation-scripts.md)
 - [Testing Strategy](docs/project/testing-strategy.md)
 - [Deployment Strategy](docs/project/deployment-strategy.md)
+
+## AI Prompt Files
+
+Reusable prompt templates in `.github/prompts/` for use in Copilot Chat:
+
+| Prompt                  | Trigger        | Description                                                                                                                  |
+| ----------------------- | -------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| `new-feature.prompt.md` | `#new-feature` | Scaffolds a full-stack feature: backend (router, schema, service, tests), frontend (api.js + app.js), and decision log entry |
+| `review.prompt.md`      | `#review`      | Reviews code against project conventions defined in `.github/copilot-instructions.md`                                        |
